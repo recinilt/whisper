@@ -1,0 +1,5 @@
+myenv/
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+whisper-gpu.tar
