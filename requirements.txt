@@ -1,0 +1,16 @@
+# YouTube Transkript Oluşturucu - Gereksinimler
+torch>=2.0.0
+whisper
+yt-dlp
+pyannote.audio
+datasets
+transformers
+accelerate
+scipy
+librosa
+soundfile
+pydub
+numpy
+Pillow
+PyInstaller>=5.0
+pywin32;platform_system=="Windows"
